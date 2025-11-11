@@ -1,0 +1,1 @@
+{"firestore":{"database":"(default)","location":"nam5","rules":"firestore.rules","indexes":"firestore.indexes.json"},"hosting":{"public":"build/web","ignore":["firebase.json","**/.*","**/node_modules/**"]},"flutter":{"platforms":{"dart":{"lib/firebase_options.dart":{"projectId":"fir-project-1st-6689f","configurations":{"web":"1:836310652637:web:b81770ced462b17bb52d34"}}}}}}
